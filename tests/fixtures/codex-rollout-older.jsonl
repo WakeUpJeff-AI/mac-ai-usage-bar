@@ -1,0 +1,2 @@
+{"timestamp":"2026-01-10T01:00:00.000Z","type":"session_meta","payload":{"id":"sample-older"}}
+{"timestamp":"2026-01-10T01:00:05.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"input_tokens":10,"output_tokens":5}},"rate_limits":{"primary":{"used_percent":3.0,"window_minutes":300,"resets_at":4070912400},"secondary":{"used_percent":9.0,"window_minutes":10080,"resets_at":4071168000}}}}
